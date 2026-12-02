@@ -1,0 +1,17 @@
+{
+  "name": "DeskFlow — Control Center",
+  "short_name": "DeskFlow",
+  "description": "Smart Desk Ecosystem, ESP32 Station & Productivity Control Center",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

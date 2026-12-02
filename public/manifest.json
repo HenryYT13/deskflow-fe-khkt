@@ -1,0 +1,16 @@
+{
+  "name": "DeskFlow Control Center",
+  "short_name": "DeskFlow",
+  "description": "Smart Study Station, ESP32 Hub, Timetable & Focus",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
